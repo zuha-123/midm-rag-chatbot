@@ -1,0 +1,4 @@
+# HTTPS in front of the assistant. Replace the name with yours.
+assistant.midm.co.in {
+    reverse_proxy 127.0.0.1:8000
+}

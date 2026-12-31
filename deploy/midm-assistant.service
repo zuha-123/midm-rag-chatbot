@@ -1,0 +1,14 @@
+# Linux (systemd). Adjust the paths and user, copy to /etc/systemd/system/.
+[Unit]
+Description=MIDM Assistant
+After=network.target ollama.service
+
+[Service]
+User=midm
+WorkingDirectory=/opt/midm-assistant/backend
+ExecStart=/opt/midm-assistant/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --proxy-headers
+Restart=on-failure
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

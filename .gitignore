@@ -1,0 +1,33 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Database and runtime data
+backend/data/
+*.db
+*.sqlite
+*.sqlite3
+webhook_seen.db
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Reports and logs
+model_report.txt
+*.log
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

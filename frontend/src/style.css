@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body { font-family: system-ui, "Noto Sans Devanagari", sans-serif; }
+.btn { @apply rounded-lg bg-indigo-700 px-3 py-2 text-sm font-medium text-white hover:bg-indigo-800 disabled:opacity-50; }
+.btn2 { @apply rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm hover:bg-slate-50; }
+.input { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+@layer base { *, ::before, ::after { border-color: var(--color-slate-200); } }
